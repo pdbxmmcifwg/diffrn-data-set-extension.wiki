@@ -1,0 +1,5 @@
+- [[Examples]]
+  - [[Examples (v50)|ExamplesV50]]
+    - [[Global Phasing software|ExamplesV50#GPhL]]
+  - [[Examples (v5-next)|ExamplesV5Next]]
+    - [[Global Phasing software|ExamplesV5Next#GPhL]]
